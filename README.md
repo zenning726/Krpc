@@ -1,6 +1,6 @@
 # Krpc
 
-Krpc 是一个 C++20 RPC 学习项目，使用 Muduo 处理 TCP I/O、Protobuf 定义服务和序列化消息、ZooKeeper 注册与发现服务。仓库包含一个模拟登录服务和并发客户端，可在 Linux 或 WSL 中运行。
+Krpc 使用 Muduo 处理 TCP I/O、Protobuf 定义服务和序列化消息、ZooKeeper 注册与发现服务。仓库包含一个模拟登录服务和并发客户端，可在 Linux 或 WSL 中运行。
 
 ## 调用流程
 
